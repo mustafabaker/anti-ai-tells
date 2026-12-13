@@ -1,17 +1,32 @@
 # anti-ai-tells / منع علامات الذكاء الاصطناعي
 
-**EN:** A bilingual (English + Arabic) agent skill that stops models from emitting the tells of AI-generated output, and gives reviewers a cluster-based way to detect them. It covers chat replies, prose, Arabic text, code, code review, UI, web design, Markdown, reports, comments, and edit summaries. It is an always-on rule in the global `AGENTS.md` of the host, not an opt-in style preference.
+**EN:** A bilingual (English + Arabic) agent skill that stops models from emitting the tells of AI-generated output, and gives reviewers a cluster-based way to detect them. It covers chat replies, prose, Arabic text, code, code review, UI, web design, Markdown, reports, comments, and edit summaries. The core is a short always-on rule; the detailed inventories load on demand per medium, so the token cost stays proportional to the task.
 
-**AR:** مهارة ثنائية اللغة (إنجليزية + عربية) تمنع النماذج من إنتاج علامات المخرجات المولّدة آلياً، وتمنح المراجعين طريقة تعتمد على مجموعة علامات لا على علامة واحدة. تغطي الردود والنثر والعربية والشيفرة ومراجعة الشيفرة والواجهات وتصميم الويب وMarkdown والتقارير والتعليقات وملخصات التحرير. هي قاعدة دائمة في `AGENTS.md` العام، ليست تفضيلاً اختيارياً.
+**AR:** مهارة ثنائية اللغة (إنجليزية + عربية) تمنع النماذج من إنتاج علامات المخرجات المولّدة آليًا، وتمنح المراجعين طريقة تعتمد على مجموعة علامات لا على علامة واحدة. تغطي الردود والنثر والعربية والشيفرة ومراجعة الشيفرة والواجهات وتصميم الويب وMarkdown والتقارير والتعليقات وملخصات التحرير. النواة قاعدة قصيرة دائمة التطبيق؛ والقوائم التفصيلية تُحمَّل عند الحاجة حسب الوسيط، فتبقى كلفتها الرمزية متناسبة مع المهمة.
 
-## What is inside / المحتويات
+## Structure / البنية
 
-- `SKILL.md` — the complete bilingual checklist, AI-vocabulary era tables, per-medium prohibitions and replacements, pre-output self-check, review-mode limits, and the full source list.
-- `docs/SOURCES.md` — every source used, with Wikipedia / non-Wikipedia / local-skill labels and what each one covers.
-- `tests/BEFORE.md` — same prompt answered with the rule deliberately disabled.
-- `tests/AFTER.md` — same prompt answered with `anti-ai-tells` loaded and its pre-output self-check applied.
-
-The two test files are a controlled demonstration: the prompt is identical; only the rule changes. Public repo created at the user's explicit request.
+```
+SKILL.md                    slim core: governing rule, routing, self-check
+references/
+  english-prose.md          chat, prose, messages (incl. AI-vocabulary era tables)
+  arabic.md                 Arabic tells, translationese, RTL/Unicode artefacts
+  code.md                   code and programming tells
+  ui.md                     UI and web design tells
+  docs-markdown.md          docs, Markdown, reports, comments, summaries
+  community.md              forum/tool-reported tells (Claudisms, Tropes.fyi, ...)
+  sources.md                full bibliography
+docs/
+  SOURCES.md                sources with Wikipedia / non-Wikipedia / local labels
+  SOURCES-FORUMS.md         forum and tool sources, with access status and dates
+templates/
+  AGENTS-block.md           the always-apply block to paste into your AGENTS.md
+tests/
+  BEFORE.md  AFTER.md       same prompt, rule off vs on (single-sample demonstration)
+  COMPARISON.md             signal-by-signal comparison
+  DETECTOR-RESULTS.md       public detector runs on the samples (incl. failures)
+LICENSE                     MIT
+```
 
 ## Core rule / القاعدة الأساسية
 
@@ -21,12 +36,30 @@ The two test files are a controlled demonstration: the prompt is identical; only
 
 ## Install / التثبيت
 
-Copy `SKILL.md` to `~/.agents/skills/anti-ai-tells/SKILL.md`, then add the `Anti-AI-Tells Rule (always apply)` block from the host `AGENTS.md` so it loads before any substantial output.
+1. Copy the whole folder to your skills directory:
 
-انسخ `SKILL.md` إلى `~/.agents/skills/anti-ai-tells/SKILL.md`، ثم أضف قسم `Anti-AI-Tells Rule (always apply)` من ملف `AGENTS.md` العام كي يُحمّل قبل أي مخرج جوهري.
+   ```bash
+   cp -r anti-ai-tells ~/.agents/skills/anti-ai-tells
+   ```
+
+2. Add the block from `templates/AGENTS-block.md` to your global `AGENTS.md` so the rule loads before any substantial output.
+
+انسخ المجلد كاملًا إلى مجلد المهارات، ثم أضف قسم `Anti-AI-Tells Rule (always apply)` من `templates/AGENTS-block.md` إلى ملف `AGENTS.md` العام كي يُحمَّل قبل أي مخرج جوهري.
+
+## Validation status / حالة التحقق
+
+Honest limits, recorded in `tests/`:
+
+- The BEFORE/AFTER pair is a **single-sample demonstration** (one prompt, one free model), not a statistical study.
+- The only completed public-detector pair tied (both 100% AI) — see `tests/DETECTOR-RESULTS.md`. No detector score is used as evidence anywhere in this skill.
+- Pass^k reliability runs are pending; treat the samples as a worked example, not proof of effect size.
 
 ## Sources / المصادر
 
-See `docs/SOURCES.md` and the `Sources / المصادر` section of `SKILL.md`. Wikipedia does not provide visual web-design tells, a dedicated code-style tells list, or Arabic-specific tells; those gaps are filled by explicitly labelled non-Wikipedia sources and the local `arabic-writing` / `arabic-rtl-fixer-ai-skill` skills.
+See `docs/SOURCES.md`, `docs/SOURCES-FORUMS.md`, and `references/sources.md`. Wikipedia does not provide visual web-design tells, a dedicated code-style tells list, or Arabic-specific tells; those gaps are filled by explicitly labelled non-Wikipedia sources and the local `arabic-writing` / `arabic-rtl-fixer-ai-skill` skills.
 
-انظر `docs/SOURCES.md` وقسم `Sources / المصادر` في `SKILL.md`. لا توفر ويكيبيديا علامات تصميم الويب البصرية ولا قائمة مخصصة لعلامات الشيفرة ولا علامات عربية خاصة؛ تُملأ هذه الفجوات بمصادر غير ويكيبيدية موسومة والمهارتين المحليتين `arabic-writing` و`arabic-rtl-fixer-ai-skill`.
+انظر `docs/SOURCES.md` و`docs/SOURCES-FORUMS.md` و`references/sources.md`. لا توفر ويكيبيديا علامات تصميم الويب البصرية ولا قائمة مخصصة لعلامات الشيفرة ولا علامات عربية خاصة؛ تُملأ هذه الفجوات بمصادر غير ويكيبيدية موسومة والمهارتين المحليتين `arabic-writing` و`arabic-rtl-fixer-ai-skill`.
+
+## License / الترخيص
+
+MIT — see `LICENSE`.

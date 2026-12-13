@@ -14,27 +14,21 @@ We made Nook for people who write short notes often and lose them among folders 
 
 ```python
 def summarize(items):
-    """Return the average of a list of numbers as a formatted string.
-
-    Args:
-        items: A non-empty list of ints or floats.
-
-    Returns:
-        A string such as "Average: 2.00".
+    """Average a list of numbers; return a formatted string.
 
     Raises:
-        TypeError: If items is not a list or holds a non-number.
-        ValueError: If items is empty.
+        ValueError: If the list is empty.
+        TypeError: If any item is not a number.
     """
-    if not isinstance(items, list):
-        raise TypeError("items must be a list")
     if not items:
-        raise ValueError("items must not be empty")
-    for number in items:
-        if not isinstance(number, (int, float)):
-            raise TypeError("items must contain only numbers")
+        raise ValueError("Cannot summarize an empty list.")
+
+    for item in items:
+        if not isinstance(item, (int, float)):
+            raise TypeError(f"All items must be numbers, got {type(item).__name__}: {item!r}")
+
     average = sum(items) / len(items)
-    return f"Average: {average:.2f}"
+    return f"The average of {len(items)} item(s) is {average:.2f}."
 ```
 
 ## العربية

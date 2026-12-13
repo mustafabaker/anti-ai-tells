@@ -51,8 +51,8 @@ All Wikipedia titles above were confirmed to exist via the MediaWiki API (`actio
 
 ## Local skills: Arabic tells / مهارات محلية: علامات عربية
 
-- `C:\Users\musta.DC-PC\.agents\skills\arabic-writing\SKILL.md` — "AI-Arabic smell test": من قبل + passive، قام بـ + verbal noun، الخاص بك، يتم/تمّ، حيث، copular calque، connector over-explicitation، doubled كلما.
-- `C:\Users\musta.DC-PC\.agents\skills\arabic-rtl-fixer-ai-skill\SKILL.md` — logical Unicode, no invisible bidi controls, no Arabic Presentation Forms, no blind ZWJ/ZWNJ deletion, native lists and direction.
+- `~/.agents/skills/arabic-writing\SKILL.md` — "AI-Arabic smell test": من قبل + passive، قام بـ + verbal noun، الخاص بك، يتم/تمّ، حيث، copular calque، connector over-explicitation، doubled كلما.
+- `~/.agents/skills/arabic-rtl-fixer-ai-skill\SKILL.md` — logical Unicode, no invisible bidi controls, no Arabic Presentation Forms, no blind ZWJ/ZWNJ deletion, native lists and direction.
 
 ## Deliberately excluded / مستبعد عمداً
 
