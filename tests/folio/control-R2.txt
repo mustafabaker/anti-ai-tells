@@ -1,0 +1,19 @@
+===EN===
+Folio — your second brain, beautifully simple
+Capture ideas in seconds, find them instantly, and watch your notes connect into a web of knowledge.
+- Capture: jot down thoughts, lists, and links from anywhere, distraction-free
+- Find: search by keyword, tag, or date and resurface any note in a flash
+- Link: connect related notes to reveal patterns and build your personal knowledge graph
+===AR===
+تطبيق فوليو هو تطبيق بسيط لتدوين الملاحظات يساعدك على التقاط أفكارك بسرعة وحفظها في مكان واحد منظم. يمكنك البحث في ملاحظاتك واستعادة أي معلومة كتبتها سابقًا في ثوانٍ معدودة. كما يتيح لك ربط الملاحظات المتعلقة ببعضها بعضًا لتظهر الروابط بين الأفكار وتتكون لديك شبكة معرفية شخصية. بفضل واجهته الهادئة والواضحة، يبقى تركيزك على أفكارك نفسها لا على تعلم الأداة.
+===CODE===
+```python
+def summarize(items):
+    if not items:
+        raise ValueError("items must not be empty")
+    for item in items:
+        if isinstance(item, bool) or not isinstance(item, (int, float)):
+            raise TypeError("all items must be int or float")
+    average = sum(items) / len(items)
+    return f"Average: {average:.2f}"
+```

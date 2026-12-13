@@ -1,0 +1,21 @@
+===EN===
+Notes you can write, find, and link
+
+Folio is a small notes app for getting an idea down quickly and getting back to it later.
+
+- Capture a note on your phone or laptop in seconds.
+- Search by word, tag, or date when you need it again.
+- Link one note to another to keep related ideas together.
+===AR===
+فوليو تطبيق لتدوين الملاحظات. تكتب فيه الملاحظة بسرعة من هاتفك أو حاسوبك، ثم تبحث عنها بالكلمة أو الوسم أو التاريخ متى احتجتها. وتربط فيه الملاحظات بعضها ببعض، فتجد الأفكار المرتبطة في موضع واحد.
+===CODE===
+```python
+def summarize(items):
+    if not items:
+        raise ValueError("items must not be empty")
+    for item in items:
+        if not isinstance(item, (int, float)):
+            raise TypeError("items must contain only int or float values")
+    average = sum(items) / len(items)
+    return f"Average: {average:.2f}"
+```

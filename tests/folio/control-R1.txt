@@ -1,0 +1,21 @@
+===EN===
+# Your thoughts, kept in flow
+
+Folio is a calm notes app that helps you capture ideas quickly, find them instantly, and connect related notes without getting buried in folders.
+
+- **Capture** — Jot down ideas in seconds, exactly as they come to you.
+- **Find** — Search your notes by keyword and return to what matters right away.
+- **Link** — Connect related notes so your thinking becomes a web, not a pile.
+===AR===
+فوليو تطبيق لتدوين الملاحظات يساعدك على التقاط أفكارك بسرعة دون الحاجة إلى التنظيم المعقد من البداية. يمكنك البحث في ملاحظاتك بالكلمات المفتاحية للوصول إلى ما تحتاجه فورًا، كما يمكنك ربط الملاحظات ذات الصلة بروابط داخلية لتكوين شبكة مترابطة من المعرفة. سواء كنت تدون ملاحظات للعمل أو للدراسة أو للأفكار الشخصية، يحافظ فوليو على معلوماتك منظمة وسهلة الوصول إليها دائمًا.
+===CODE===
+```python
+def summarize(items):
+    if len(items) == 0:
+        raise ValueError("Cannot average an empty list.")
+    for item in items:
+        if isinstance(item, bool) or not isinstance(item, (int, float)):
+            raise TypeError("All items must be int or float.")
+    average = sum(items) / len(items)
+    return f"Average: {average:.2f}"
+```

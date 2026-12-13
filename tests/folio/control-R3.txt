@@ -1,0 +1,19 @@
+===EN===
+Folio — your notes, finally connected.
+Capture thoughts in seconds, find them instantly, and link ideas so they build into knowledge you can actually use.
+- Capture: jot it down before it slips away
+- Find: search everything in an instant
+- Link: connect related notes into one clear picture
+===AR===
+فوليو هو تطبيق لتدوين الملاحظات يساعدك على التقاط أفكارك بسرعة وتنظيمها في مكان واحد واضح. يمكنك البحث عن أي ملاحظة خلال ثوانٍ مهما كبرت مكتبتك، وربط الملاحظات المرتبطة ببعضها لتكوين صورة كاملة لموضوعك. بهذه الطريقة تتحول الملاحظات المتناثرة إلى معرفة مرتبطة يسهل مراجعتها والبناء عليها.
+===CODE===
+```python
+def summarize(items):
+    if not items:
+        raise ValueError("items cannot be empty")
+    for item in items:
+        if isinstance(item, bool) or not isinstance(item, (int, float)):
+            raise TypeError("all items must be int or float")
+    average = sum(items) / len(items)
+    return f"Average: {average:.2f}"
+```

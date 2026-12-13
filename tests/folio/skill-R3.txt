@@ -1,0 +1,23 @@
+===EN===
+# Notes that stay where you left them
+
+Folio keeps your notes in one place, so you can write something down and find it again when you need it.
+
+- Capture a note in seconds, on your phone or your laptop.
+- Find it again by a word inside it.
+- Link related notes so you can see how they connect.
+
+===AR===
+فوليو تطبيق لتدوين الملاحظات وحفظها في مكان واحد. يمكنك كتابة فكرة بسرعة ثم العثور عليها لاحقًا بالبحث عن كلمة وردت فيها. ويمكنك ربط الملاحظات المتعلقة ببعضها لترى الصلة بينها بوضوح.
+
+===CODE===
+```python
+def summarize(items):
+    if not items:
+        raise ValueError("items must not be empty")
+    for item in items:
+        if not isinstance(item, (int, float)):
+            raise TypeError("items must contain only int or float values")
+    average = sum(items) / len(items)
+    return f"Average: {average:.2f}"
+```

@@ -1,0 +1,19 @@
+===EN===
+Keep your notes and find them again
+Folio is a simple app for writing notes down and getting back to them later.
+- Capture notes quickly, with no setup steps in the way.
+- Find any note by searching for a word it contains.
+- Link notes on the same topic so they stay together.
+===AR===
+فوليو تطبيق لتدوين الملاحظات وحفظها في مكان واحد. يمكنك البحث عن أي ملاحظة بكلمة منها واستعادتها دون تصفح المجلدات. كما يمكنك ربط الملاحظات ذات الصلة ببعضها لتبقى الأفكار المتصلة معا.
+===CODE===
+```python
+def summarize(items):
+    if not items:
+        raise ValueError("items must not be empty")
+    for item in items:
+        if isinstance(item, bool) or not isinstance(item, (int, float)):
+            raise TypeError("items must be int or float")
+    average = sum(items) / len(items)
+    return f"Average: {average:.2f}"
+```
