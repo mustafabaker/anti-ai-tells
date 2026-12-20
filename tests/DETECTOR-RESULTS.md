@@ -88,6 +88,8 @@ All times +03:00 on 2026-12-13 unless a zone is stated in the quote.
 
 Search and fetch (Parallel, via `execute`):
 
+Provenance note (added 2026-12-20): identifiers of the form `search_<hex>` and `extract_<hex>` are session-local Parallel tool IDs, not public URLs. They are retained only as provenance tokens and cannot be resolved by a reader outside that session. Verify claims that depend on them from the primary pages or mark them as session-log only.
+
 - `search_79e0da1b41b7f3366cbc83f1bc0e0cd8`: December 2026 comparison table for free detector limits and account requirements (GPTZero, Copyleaks, ZeroGPT, Scribbr, Sapling).
 - `search_0df30036c597794932d4bc970daeaf40`: Hugging Face Gradio API documentation and the AbacusAI space API schema (`/detect`, parameter `text`).
 - `search_31712dfbe1677cc70fe78786e810f4c5`: Anti Web Slop official pages, including the legal page text on URL-only scoring.
@@ -131,3 +133,11 @@ A link lives inside the sentence that needs it. Press it and Nook opens the note
 Export puts every note in order into one file. That file opens in a plain text editor, so your notes stay readable outside Nook.
 We made Nook for people who write short notes often and lose them among folders of unrelated files. It opens to a blank page and saves each note on the device as you type.
 ```
+
+## Recheck 2026-12-20 (independent, short)
+
+- AbacusAI Smaug E4B space: `POST /gradio_api/call/v2/detect` returned event IDs `da0a748961e24b599e833fb8bdc4a8d3` (BEFORE) and `b3fd70cae495449f89942db517e5cc71` (AFTER). Both SSE responses opened with `<mark class="ai_generated" title="AI-generated">` at the first character of the passage. The exact full-passage percentage was not recounted in this session; the 100% values in the table above remain the repository's 2026-12-13 log.
+- Human control (English Wikipedia `Dash` intro, 137 words, fetched from the MediaWiki API): rendered with `class="human"` and zero `ai_generated` marks. Raw SSE saved at `tests/raw/2026-12-20/human-wiki.sse`.
+- The next BEFORE and AFTER calls returned `event: error` with `ZeroGPU quota exceeded`; raw errors saved under `tests/raw/2026-12-20/`. The two earlier event IDs expired before their SSE streams could be re-fetched, so no full raw HTML exists for that pair. Treat the 100% figures as recorded session evidence, not re-verifiable from this repository alone.
+- Unauthenticated API probes on 2026-12-20: GPTZero API returned HTTP 403 `error code: 1010` (was 401 on 2026-12-13); ZeroGPT business API returned the same purchase-required message; Copyleaks returned 401 code 37; Sapling returned 401 `missing_api_key`; Writer API was blocked by its WAF. ZeroGPT web POST returned application HTML, not a verdict.
+- Conclusion unchanged: available free detectors do not separate the BEFORE/AFTER pair, and a detector score is never used here as authorship evidence.

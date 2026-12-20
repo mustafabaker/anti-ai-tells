@@ -23,3 +23,9 @@ _Loaded on demand from `anti-ai-tells`._
 | Second-wave defaults (Codex Design, late 2026): cream + serif + terracotta palette, one italic serif accent word in the headline, grain texture | Do not swap one uniform for the next. Derive palette, type, and texture from the brand, product, and audience, and note the choice. |
 
 One tell is taste. A page showing six of these together, with no brand-specific decision visible, reads as generated.
+
+### Evidence notes (2026-12-20)
+
+- The visual checklist above comes from industry guides and observational data (Codex Design, SCALR, Fountain Institute, Anti Web Slop 509-site data, NN/g tool reviews). Those sources show prevalence and practice, never proof about one page.
+- Peer-reviewed or empirical support for the broader risk: arXiv 2603.13036 on design homogenization in web vibe coding; arXiv 2611.29822, where none of 90 generated baseline sites was fully accessible and color contrast was the most frequent violation (average 80.43 violated elements); CHI 2025 (`10.1145/3706598.3713564`) on stylistic homogenization.
+- Treat a visual tell as a cluster signal with context: a single gradient, radius, or typeface proves nothing.

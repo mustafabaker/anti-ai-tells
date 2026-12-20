@@ -9,6 +9,10 @@ Grading: deterministic counts (banned-vocabulary list from the skill's own
 self-check, em dashes, bold labels, Arabic tell substrings) + code execution
 on fixed cases. Every flagged match was read manually.
 
+Reproduce the counts with `python3 tests/tell_counter.py --check` (added
+2026-12-20). The script publishes the full term list: control totals 9, 8, 3
+(mean 6.67) and skill totals 0, 0, 0 reproduce exactly.
+
 ## Results / النتائج
 
 | Metric (per rep, mean of 3) | Control (no skill) | With anti-ai-tells (slim core) |

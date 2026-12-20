@@ -28,7 +28,7 @@ Arabic governing rule: لا تنتج علامة معروفة متى وُجد ب�
 | UI and web design | `references/ui.md` |
 | Docs, Markdown, reports, comments | `references/docs-markdown.md` |
 | Community-reported tells (Claudisms, Tropes.fyi, forums) | `references/community.md` |
-| Sources and what each covers | `references/sources.md`, `docs/SOURCES.md`, `docs/SOURCES-FORUMS.md` |
+| Sources, evidence tiers, and what each covers | `docs/SOURCES.md`, `docs/SOURCES-FORUMS.md` (pointer: `references/sources.md`) |
 
 Load the reference for the medium you are producing or reviewing. If Arabic is involved, the Arabic reference replaces the English prose one.
 
