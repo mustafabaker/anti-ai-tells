@@ -17,3 +17,9 @@ Wikipedia has no dedicated code-style tells list equivalent to WP:AISIGNS. The i
 | Comments that restate code, generic docstrings, banner comments, emoji in code comments | Comment why/constraint/invariant only, at the repo's density. Identifier and comment style follows the repo, even if other rules in this skill would differ. |
 | Insecure defaults typical of generated snippets: hardcoded secrets, auth disabled, unsafe queries, debug left on | Secure default from the start: secrets from environment, parameterized queries, no weakening of auth for convenience. |
 | Unverified delivery: "done" with no build/test evidence | Run the repo's build/tests/lint. Report exactly what passed and what was not checked. |
+
+### Evidence notes (2026-12-20)
+
+- Style inconsistencies are measured, not impressionistic: Wang et al. (2025, PACMSE, `10.1145/3715749`) built a 24-type coding-style inconsistency taxonomy.
+- Quality and security: Liu et al. (2024, TOSEM, `10.1145/3643674`) on ChatGPT code quality issues; Fu et al. (2025, TOSEM, `10.1145/3716848`) on security weaknesses in Copilot code inside GitHub projects; arXiv 2603.28592 on real-world AI-code debt; arXiv 2606.23130 on vulnerabilities in vibe-coded apps; arXiv 2611.38347 on missing tests (52.8% versus about 90% in popular projects); arXiv 2604.16754 on review cost.
+- These findings describe risk and prevalence. A single naming choice or comment style is not proof of AI authorship; match the host repository and require context.

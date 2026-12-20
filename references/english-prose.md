@@ -43,3 +43,9 @@ Also on the WP watch list (any era): `deep dive`, `robust`, `meticulous/meticulo
 | Title Case headings (`Impact of Technology and Digitalization`) | Sentence case (`Impact of technology and digitalization`), unless house style requires title case. |
 | Emoji at the start of headings or list entries (`🚀 Fast`, `✨ About me`) | No emoji in headings. Emoji in a casual message to a person who uses them is genre-correct, not a tell. |
 | Boldface on many phrases in one passage; inline-header vertical lists (`**Label:** text` repeated) | Bold only a term at first definition. Use prose where an argument flows; a list where items are truly parallel. |
+
+### Evidence notes (2026-12-20)
+
+- Lexical markers are measurable but era- and genre-bound: Kobak et al. (2025, Science Advances, `10.1126/sciadv.adt3813`) found an abrupt rise of style words in 15 million PubMed abstracts and estimated that at least 13.5% of 2024 abstracts were processed with LLMs. That does not turn any single word into proof about a paragraph.
+- Detector scores are not evidence of authorship: Weber-Wulff et al. (2023, `10.1007/s40979-023-00146-z`), Liang et al. (2023, `10.1016/j.patter.2023.100779`) on bias against non-native English writers, Sadasivan et al. (2025, `10.48550/arxiv.2303.11156`) on robustness limits, and Tang et al. (2024, `10.1145/3624725`).
+- Homogenization is broader than a word list: CHI 2025 (`10.1145/3706598.3713564`) found AI suggestions narrow style and cultural nuance. The governing rule remains a cluster plus context.
